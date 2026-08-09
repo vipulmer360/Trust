@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="gu" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google" content="notranslate">
+    <title>શ્રી હિંગળાજધામ ટ્રસ્ટ (નવાગામ)</title>
+    
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="decoration dec-1"></div>
+    <div class="decoration dec-2"></div>
+
+    <div class="container">
+        <h1>શ્રી હિંગળાજધામ ટ્રસ્ટ (નવાગામ)</h1>
+    </div>
+
+    <div class="nav-wrapper">
+        <nav class="menu-bar">
+            <a class="menu-item" href="#">મુખ્ય પૃષ્ઠ</a>
+            <a class="menu-item active" href="#">દાતા શ્રી</a>
+            <a class="menu-item" href="#">આવક-જાવક</a>
+            <a class="menu-item" href="#">ગેલેરી</a>
+            <a class="menu-item" href="#">સંપર્ક</a>
+        </nav>
+        
+        <div class="settings-container">
+            <button class="settings-btn" id="settingsBtn">⚙️</button>
+            <div class="dropdown-menu" id="settingsDropdown">
+                <a class="dropdown-item" id="openDonorModal">દાતા શ્રી ઉમેરો</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="content-area">
+        <!-- Home View -->
+        <section id="view-home" class="view-section">
+            <h2>મુખ્ય પૃષ્ઠ</h2>
+            <p>ટ્રસ્ટ ની માહિતી અહીં આવશે...</p>
+        </section>
+
+        <!-- Donors View (DEFAULT) -->
+        <section id="view-donors" class="view-section active">
+            
+            <!-- Sync Status Bar -->
+            <div class="sync-bar">
+                <span class="sync-status" id="syncStatus">—</span>
+                <button class="sync-btn" id="syncBtn" title="Sync Now">🔄</button>
+            </div>
+
+            <!-- Book Owners List -->
+            <div id="bookOwnersList" class="book-owners-list">
+                <h2>દાતા શ્રી ની યાદી</h2>
+                <div class="loading-spinner" id="loadingSpinner">
+                    <div class="spinner"></div>
+                    <p>ડેટા લોડ થઈ રહ્યો છે...</p>
+                </div>
+                <ol id="ownersList" class="owners-list">
+                    <!-- JS se inject hoga -->
+                </ol>
+            </div>
+
+            <!-- Book Detail View (hidden by default) -->
+            <div id="bookDetail" class="book-detail" style="display:none;">
+                <button class="back-btn" id="backBtn">← પાછા જાઓ</button>
+                <h2 id="bookOwnerName"></h2>
+                <div class="table-wrapper">
+                    <table class="donor-table" id="donorTable">
+                        <thead id="tableHead">
+                            <!-- Headers from Row 6 -->
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Data from Row 7+ -->
+                        </tbody>
+                        <tfoot id="tableFoot">
+                            <!-- Total row -->
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Donor Management Modal -->
+    <div class="modal-overlay" id="donorModal">
+        <div class="modal">
+            <span class="close-modal" id="closeDonorModal">&times;</span>
+            <h2>દાતા શ્રી ઉમેરો</h2>
+            <div class="input-group">
+                <input type="text" id="donorNameInput" placeholder="દાતા નું નામ લખો...">
+                <button class="btn-primary" id="addDonorBtn">ઉમેરો</button>
+            </div>
+            <ul class="donor-list" id="donorList">
+                <!-- Donors will be injected here via JS -->
+            </ul>
+        </div>
+    </div>
+
+    <!-- Update Banner Removed -->
+
+    <script src="js/app.js"></script>
+</body>
+</html>
